@@ -10,6 +10,7 @@ The workbench keeps upstream sources pinned, describes each plugin through agent
 |---|---|---|
 | `pstack` | Cursor/Lauren Tan | pinned `cursor/plugins` submodule |
 | `karpathy-guidelines` | Forrest Chang / multica-ai | curated copy with attribution |
+| `asd-ste100` | Dustin Yuchen Teng / danyuchn | pinned curated adaptation; relaxed explanations, strict mode on request |
 
 ## Architecture
 
@@ -165,7 +166,17 @@ Cursor and Claude activation use one shared document lock and a private recovery
 
 - `default`: all plugins;
 - `pstack`: pstack only;
-- `minimal`: Karpathy guidelines only.
+- `minimal`: Karpathy guidelines only;
+- `asd-ste100`: Simplified Technical English only.
+
+The `asd-ste100` skill adapts [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) at commit `d714e5364e16825dbb6fe7194671d6a435e9fb3f` (upstream 0.4.0), with its MIT license retained. The skill makes explanations and rewrites clearer with relaxed Simplified Technical English by default, inspired by [Karpathy's suggested use](https://x.com/karpathy/status/2105819303471976479). Ask for "80% STE" for natural, direct prose, or explicitly request strict STE for a standards-focused pass. It preserves technical depth and exact code tokens; it is not a compliance certifier. See [its notice](plugins/asd-ste100/NOTICE.md) for sources and copyright boundaries.
+
+```bash
+agent-workbench --profile asd-ste100 plan --target hermes
+agent-workbench --profile asd-ste100 install --target hermes
+```
+
+Use `--destination` to select a profile-specific skills directory rather than the target's default destination.
 
 Profiles select plugins and allowed targets. They cannot change source provenance or artifact paths.
 

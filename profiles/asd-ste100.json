@@ -1,0 +1,31 @@
+{
+  "$schema": "./schema.json",
+  "schemaVersion": 1,
+  "id": "asd-ste100",
+  "plugins": {
+    "include": [
+      "asd-ste100"
+    ],
+    "exclude": []
+  },
+  "targets": [
+    {
+      "id": "agents"
+    },
+    {
+      "id": "claude"
+    },
+    {
+      "id": "cursor"
+    },
+    {
+      "id": "codex"
+    },
+    {
+      "id": "grok"
+    },
+    {
+      "id": "hermes"
+    }
+  ]
+}

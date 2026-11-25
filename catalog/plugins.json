@@ -11,6 +11,12 @@
   },
   "sources": [
     {
+      "id": "asd-ste100-upstream",
+      "kind": "curated-copy",
+      "path": "plugins",
+      "upstream": "https://github.com/danyuchn/asd-ste100-skill.git"
+    },
+    {
       "id": "cursor-plugins",
       "kind": "git-submodule",
       "path": "vendor/cursor-plugins",
@@ -25,6 +31,19 @@
     }
   ],
   "plugins": [
+    {
+      "id": "asd-ste100",
+      "source": "asd-ste100-upstream",
+      "artifacts": {
+        "cursor-plugin": { "path": "asd-ste100" },
+        "claude-plugin": { "path": "asd-ste100" },
+        "agent-skills": { "path": "asd-ste100/skills" }
+      },
+      "provenance": {
+        "upstream": "https://github.com/danyuchn/asd-ste100-skill/tree/d714e5364e16825dbb6fe7194671d6a435e9fb3f",
+        "notice": "plugins/asd-ste100/NOTICE.md"
+      }
+    },
     {
       "id": "pstack",
       "source": "cursor-plugins",

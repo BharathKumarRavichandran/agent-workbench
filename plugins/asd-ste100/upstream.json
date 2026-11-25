@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/danyuchn/asd-ste100-skill",
+  "revision": "d714e5364e16825dbb6fe7194671d6a435e9fb3f",
+  "version": "0.4.0",
+  "unchanged_files": {
+    "LICENSE": {
+      "upstream_path": "LICENSE",
+      "sha256": "d3c674e8592076c9021a59b55177adbcba6fd7e1710082becb922522b22ec672"
+    },
+    "upstream/SKILL.md": {
+      "upstream_path": "SKILL.md",
+      "sha256": "47e95213786b159e64275881f46da8cc020b55da12ddf24d82f57f1a6f58f188"
+    },
+    "skills/asd-ste100/LICENSE": {
+      "upstream_path": "LICENSE",
+      "sha256": "d3c674e8592076c9021a59b55177adbcba6fd7e1710082becb922522b22ec672"
+    },
+    "skills/asd-ste100/references/writing-rules.md": {
+      "upstream_path": "references/writing-rules.md",
+      "sha256": "4b92c86bf803f9f54e069767d34dc7356fbb95fb52a3f28476093917c608c102"
+    },
+    "skills/asd-ste100/examples/before-after.md": {
+      "upstream_path": "examples/before-after.md",
+      "sha256": "54ed6e53c2674d1d068fc2b7c870667abea2faa1d5a5743c100b987e5b57361a"
+    },
+    "skills/asd-ste100/examples/linter-edge-cases.md": {
+      "upstream_path": "examples/linter-edge-cases.md",
+      "sha256": "b6cc08af876014453b0c72d26ee4bfaeed1e9a154b5046947392752911ce1774"
+    },
+    "skills/asd-ste100/scripts/ste-lint.py": {
+      "upstream_path": "scripts/ste-lint.py",
+      "sha256": "66c454b94dea0f81334f36b222775b62b6ec24e25c0e62308f23c550ef3eaa3d"
+    }
+  },
+  "adapted_file": "skills/asd-ste100/SKILL.md"
+}

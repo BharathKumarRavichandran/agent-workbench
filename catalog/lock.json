@@ -3,6 +3,14 @@
   "marketplace": "bharath-agent-plugins",
   "sources": [
     {
+      "id": "asd-ste100-upstream",
+      "kind": "curated-copy",
+      "path": "plugins",
+      "upstream": "https://github.com/danyuchn/asd-ste100-skill.git",
+      "branch": null,
+      "revision": null
+    },
+    {
       "id": "cursor-plugins",
       "kind": "git-submodule",
       "path": "vendor/cursor-plugins",
@@ -20,6 +28,20 @@
     }
   ],
   "plugins": [
+    {
+      "id": "asd-ste100",
+      "source": "asd-ste100-upstream",
+      "version": "0.4.0",
+      "skills": 1,
+      "components": {
+        "agent-skills": 1
+      },
+      "artifacts": {
+        "agent-skills": "plugins/asd-ste100/skills",
+        "claude-plugin": "plugins/asd-ste100",
+        "cursor-plugin": "plugins/asd-ste100"
+      }
+    },
     {
       "id": "pstack",
       "source": "cursor-plugins",
